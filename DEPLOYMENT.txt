@@ -1,0 +1,12 @@
+SWING TRADER — FREE HOSTING SETUP
+1. Extract this ZIP. Upload its contents (including hidden .github directory) to your PRIVATE GitHub repository. Do not upload secrets. GitHub's browser upload may omit hidden files; use Git or GitHub Desktop if needed.
+2. In Cloudflare Workers & Pages, create a KV namespace named SWING_DATA. Copy its ID into web/wrangler.toml replacing REPLACE_WITH_KV_ID. Commit this change.
+3. On your laptop with Node.js installed, open a terminal in web and run:
+   npx wrangler@4 login
+   npx wrangler@4 deploy
+   npx wrangler@4 secret put APP_PASSWORD
+   Choose a strong random ASCII password (never commit it). Open the HTTPS workers.dev URL; username trader, password the secret.
+4. In Cloudflare create a scoped API token with Workers KV Storage Edit permission for your account. Copy the account ID. In GitHub repository Settings > Secrets and variables > Actions, add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as repository secrets.
+5. In GitHub Actions select Paper trading and Run workflow. Check logs. On success it commits the private ledger and publishes it to KV. Open the worker URL on Android and use browser Add to Home screen (installation support varies).
+6. Scheduled runs target 5 PM IST weekdays; GitHub may delay or skip runs. Replay catches up on the next successful run. Check last market date in the app. No paid services required in principle, but verify free quotas and do not enable paid plans.
+LIMITATIONS: No real orders, capital ledger or tax model. Returns are per trade; 0.10 percentage point cost at exit. Recovery starts after 25 September 2026 based on the supplied saved state; historical replay is reconstructed, not contemporaneously recorded. Yahoo adjusted prices may be revised. All 50 tickers must return every replayed session; missing data stops updates rather than silently skipping. The original rules pickle must load with compatible pandas/numpy versions. Live Yahoo access and cloud deployment have not been tested here. Basic authentication requires HTTPS and a strong ASCII password; no public GitHub Pages. No service worker/offline support. Keep the repository private. Do not run the legacy trader on the same state.

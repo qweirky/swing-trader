@@ -1,0 +1,54 @@
+{
+  "pending": [
+    {
+      "ticker": "HCLTECH.NS",
+      "signal_date": "2026-09-25 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    },
+    {
+      "ticker": "HDFCLIFE.NS",
+      "signal_date": "2026-09-25 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    },
+    {
+      "ticker": "HINDUNILVR.NS",
+      "signal_date": "2026-09-25 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    },
+    {
+      "ticker": "M&M.NS",
+      "signal_date": "2026-09-25 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    }
+  ],
+  "active": [
+    {
+      "ticker": "JIOFIN.NS",
+      "signal_date": "2026-09-23 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-09-24 00:00:00+05:30",
+      "entry_price": 229.8300018310547,
+      "bars_held": 1
+    },
+    {
+      "ticker": "POWERGRID.NS",
+      "signal_date": "2026-09-23 00:00:00+05:30",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-09-24 00:00:00+05:30",
+      "entry_price": 270.3999938964844,
+      "bars_held": 1
+    }
+  ]
+}
