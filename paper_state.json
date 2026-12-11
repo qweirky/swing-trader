@@ -1,6 +1,22 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "ticker": "NTPC.NS",
+      "signal_date": "2026-12-11",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    },
+    {
+      "ticker": "TMPV.NS",
+      "signal_date": "2026-12-11",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+    }
+  ],
   "active": [],
   "history": [],
-  "last_processed": "2026-12-10"
+  "last_processed": "2026-12-11",
+  "updated_at": "2026-12-11T23:46:54.985355+05:30"
 }
