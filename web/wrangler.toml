@@ -4,3 +4,7 @@ compatibility_date = "2025-01-01"
 [[kv_namespaces]]
 binding = "DATA"
 id = "303239f63b044d7ab6426eb5a2d8af37"
+[[rules]]
+type = "Text"
+globs = ["**/*.svg"]
+fallthrough = true
