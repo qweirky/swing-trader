@@ -1,22 +1,47 @@
 {
   "pending": [
     {
+      "ticker": "TRENT.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 5,
+      "rule_score": 46.378,
+      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)"
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 14,
+      "rule_score": 41.505,
+      "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)"
+    }
+  ],
+  "active": [
+    {
       "ticker": "NTPC.NS",
       "signal_date": "2026-12-11",
       "rule_number": 18,
       "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-14",
+      "entry_price": 319.8999938964844,
+      "bars_held": 0,
+      "current_price": 319.0,
+      "unrealized_pct": -0.28133601552227105
     },
     {
       "ticker": "TMPV.NS",
       "signal_date": "2026-12-11",
       "rule_number": 18,
       "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-14",
+      "entry_price": 267.25,
+      "bars_held": 0,
+      "current_price": 262.79998779296875,
+      "unrealized_pct": -1.6651121448199246
     }
   ],
-  "active": [],
   "history": [],
-  "last_processed": "2026-12-11",
-  "updated_at": "2026-12-11T23:46:54.985355+05:30"
+  "last_processed": "2026-12-14",
+  "updated_at": "2026-12-14T18:43:40.094935+05:30"
 }
