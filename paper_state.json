@@ -1,18 +1,11 @@
 {
   "pending": [
     {
-      "ticker": "TRENT.NS",
-      "signal_date": "2026-12-14",
-      "rule_number": 5,
-      "rule_score": 46.378,
-      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)"
-    },
-    {
-      "ticker": "HDFCBANK.NS",
-      "signal_date": "2026-12-14",
-      "rule_number": 14,
-      "rule_score": 41.505,
-      "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)"
+      "ticker": "HINDUNILVR.NS",
+      "signal_date": "2026-12-15",
+      "rule_number": 1,
+      "rule_score": 55.609,
+      "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)"
     }
   ],
   "active": [
@@ -24,7 +17,7 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 319.8999938964844,
-      "bars_held": 0,
+      "bars_held": 1,
       "current_price": 319.0,
       "unrealized_pct": -0.28133601552227105
     },
@@ -36,12 +29,36 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 267.25,
+      "bars_held": 1,
+      "current_price": 261.6000061035156,
+      "unrealized_pct": -2.1141230669726396
+    },
+    {
+      "ticker": "TRENT.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 5,
+      "rule_score": 46.378,
+      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
+      "entry_date": "2026-12-15",
+      "entry_price": 3190.0,
       "bars_held": 0,
-      "current_price": 262.79998779296875,
-      "unrealized_pct": -1.6651121448199246
+      "current_price": 3204.199951171875,
+      "unrealized_pct": 0.4451395351684928
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 14,
+      "rule_score": 41.505,
+      "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
+      "entry_date": "2026-12-15",
+      "entry_price": 878.0,
+      "bars_held": 0,
+      "current_price": 874.2000122070312,
+      "unrealized_pct": -0.4328004320010015
     }
   ],
   "history": [],
-  "last_processed": "2026-12-14",
-  "updated_at": "2026-12-14T18:43:40.094935+05:30"
+  "last_processed": "2026-12-15",
+  "updated_at": "2026-12-15T18:30:10.666765+05:30"
 }
