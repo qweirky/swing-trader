@@ -1,8 +1,8 @@
 {
   "pending": [
     {
-      "ticker": "TATASTEEL.NS",
-      "signal_date": "2026-12-16",
+      "ticker": "COALINDIA.NS",
+      "signal_date": "2026-12-17",
       "rule_number": 18,
       "rule_score": 21.214,
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
@@ -17,9 +17,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 319.8999938964844,
-      "bars_held": 2,
-      "current_price": 318.6000061035156,
-      "unrealized_pct": -0.4063731846739027
+      "bars_held": 3,
+      "current_price": 318.0,
+      "unrealized_pct": -0.5939337082635832
     },
     {
       "ticker": "TMPV.NS",
@@ -29,9 +29,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 267.25,
-      "bars_held": 2,
-      "current_price": 257.45001220703125,
-      "unrealized_pct": -3.6669739169200133
+      "bars_held": 3,
+      "current_price": 254.0,
+      "unrealized_pct": -4.957904583723105
     },
     {
       "ticker": "TRENT.NS",
@@ -41,9 +41,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 3190.0,
-      "bars_held": 1,
-      "current_price": 3155.300048828125,
-      "unrealized_pct": -1.087772764008621
+      "bars_held": 2,
+      "current_price": 3221.0,
+      "unrealized_pct": 0.9717868338557922
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -53,9 +53,9 @@
       "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 878.0,
-      "bars_held": 1,
-      "current_price": 879.0,
-      "unrealized_pct": 0.1138952164009055
+      "bars_held": 2,
+      "current_price": 877.5,
+      "unrealized_pct": -0.05694760820045275
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -65,12 +65,24 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
+      "bars_held": 1,
+      "current_price": 2167.0,
+      "unrealized_pct": -0.02768488785818146
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "signal_date": "2026-12-16",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-17",
+      "entry_price": 162.0,
       "bars_held": 0,
-      "current_price": 2175.0,
-      "unrealized_pct": 0.3413868799762021
+      "current_price": 162.11000061035156,
+      "unrealized_pct": 0.067901611328125
     }
   ],
   "history": [],
-  "last_processed": "2026-12-16",
-  "updated_at": "2026-12-16T17:42:41.185658+05:30"
+  "last_processed": "2026-12-17",
+  "updated_at": "2026-12-17T17:36:28.451713+05:30"
 }
