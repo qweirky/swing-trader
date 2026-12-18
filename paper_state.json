@@ -1,11 +1,18 @@
 {
   "pending": [
     {
-      "ticker": "COALINDIA.NS",
-      "signal_date": "2026-12-17",
-      "rule_number": 18,
-      "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
+      "ticker": "SHRIRAMFIN.NS",
+      "signal_date": "2026-12-18",
+      "rule_number": 6,
+      "rule_score": 46.329,
+      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True"
+    },
+    {
+      "ticker": "SBIN.NS",
+      "signal_date": "2026-12-18",
+      "rule_number": 13,
+      "rule_score": 41.882,
+      "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)"
     }
   ],
   "active": [
@@ -17,9 +24,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 319.8999938964844,
-      "bars_held": 3,
-      "current_price": 318.0,
-      "unrealized_pct": -0.5939337082635832
+      "bars_held": 4,
+      "current_price": 322.54998779296875,
+      "unrealized_pct": 0.8283819778195589
     },
     {
       "ticker": "TMPV.NS",
@@ -29,9 +36,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 267.25,
-      "bars_held": 3,
-      "current_price": 254.0,
-      "unrealized_pct": -4.957904583723105
+      "bars_held": 4,
+      "current_price": 257.1000061035156,
+      "unrealized_pct": -3.7979397180484042
     },
     {
       "ticker": "TRENT.NS",
@@ -41,9 +48,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 3190.0,
-      "bars_held": 2,
-      "current_price": 3221.0,
-      "unrealized_pct": 0.9717868338557922
+      "bars_held": 3,
+      "current_price": 3195.89990234375,
+      "unrealized_pct": 0.18494991673196903
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -53,9 +60,9 @@
       "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 878.0,
-      "bars_held": 2,
-      "current_price": 877.5,
-      "unrealized_pct": -0.05694760820045275
+      "bars_held": 3,
+      "current_price": 876.4500122070312,
+      "unrealized_pct": -0.17653619509894192
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -65,9 +72,9 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
-      "bars_held": 1,
-      "current_price": 2167.0,
-      "unrealized_pct": -0.02768488785818146
+      "bars_held": 2,
+      "current_price": 2177.60009765625,
+      "unrealized_pct": 0.461339709792985
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -77,12 +84,24 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-17",
       "entry_price": 162.0,
+      "bars_held": 1,
+      "current_price": 163.0399932861328,
+      "unrealized_pct": 0.641971164279509
+    },
+    {
+      "ticker": "COALINDIA.NS",
+      "signal_date": "2026-12-17",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-18",
+      "entry_price": 387.0,
       "bars_held": 0,
-      "current_price": 162.11000061035156,
-      "unrealized_pct": 0.067901611328125
+      "current_price": 388.1499938964844,
+      "unrealized_pct": 0.2971560456032085
     }
   ],
   "history": [],
-  "last_processed": "2026-12-17",
-  "updated_at": "2026-12-17T17:36:28.451713+05:30"
+  "last_processed": "2026-12-18",
+  "updated_at": "2026-12-18T17:37:24.727813+05:30"
 }
