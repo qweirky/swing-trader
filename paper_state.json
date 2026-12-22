@@ -1,13 +1,5 @@
 {
-  "pending": [
-    {
-      "ticker": "ADANIENT.NS",
-      "signal_date": "2026-12-21",
-      "rule_number": 6,
-      "rule_score": 46.329,
-      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True"
-    }
-  ],
+  "pending": [],
   "active": [
     {
       "ticker": "NTPC.NS",
@@ -17,9 +9,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 319.8999938964844,
-      "bars_held": 5,
-      "current_price": 319.04998779296875,
-      "unrealized_pct": -0.2657099467750168
+      "bars_held": 6,
+      "current_price": 317.8999938964844,
+      "unrealized_pct": -0.6251953854826242
     },
     {
       "ticker": "TMPV.NS",
@@ -29,9 +21,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 267.25,
-      "bars_held": 5,
-      "current_price": 251.14999389648438,
-      "unrealized_pct": -6.024324079893595
+      "bars_held": 6,
+      "current_price": 250.64999389648438,
+      "unrealized_pct": -6.211414818902005
     },
     {
       "ticker": "TRENT.NS",
@@ -41,9 +33,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 3190.0,
-      "bars_held": 4,
-      "current_price": 3235.0,
-      "unrealized_pct": 1.4106583072100332
+      "bars_held": 5,
+      "current_price": 3225.199951171875,
+      "unrealized_pct": 1.103446745199843
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -53,9 +45,9 @@
       "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 878.0,
-      "bars_held": 4,
-      "current_price": 868.4500122070312,
-      "unrealized_pct": -1.0876979263062303
+      "bars_held": 5,
+      "current_price": 864.7000122070312,
+      "unrealized_pct": -1.5148049878096481
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -65,9 +57,9 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
-      "bars_held": 3,
-      "current_price": 2175.300048828125,
-      "unrealized_pct": 0.35522932390530393
+      "bars_held": 4,
+      "current_price": 2152.5,
+      "unrealized_pct": -0.6966274670580197
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -77,9 +69,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-17",
       "entry_price": 162.0,
-      "bars_held": 2,
-      "current_price": 160.91000366210938,
-      "unrealized_pct": -0.6728372456115017
+      "bars_held": 3,
+      "current_price": 159.60000610351562,
+      "unrealized_pct": -1.4814777138792423
     },
     {
       "ticker": "COALINDIA.NS",
@@ -89,9 +81,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-18",
       "entry_price": 387.0,
-      "bars_held": 1,
-      "current_price": 386.8999938964844,
-      "unrealized_pct": -0.025841370417478693
+      "bars_held": 2,
+      "current_price": 388.3500061035156,
+      "unrealized_pct": 0.3488387864381437
     },
     {
       "ticker": "SHRIRAMFIN.NS",
@@ -101,9 +93,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-21",
       "entry_price": 889.1500244140625,
-      "bars_held": 0,
-      "current_price": 883.9000244140625,
-      "unrealized_pct": -0.5904515386432885
+      "bars_held": 1,
+      "current_price": 866.9000244140625,
+      "unrealized_pct": -2.50238985425012
     },
     {
       "ticker": "SBIN.NS",
@@ -113,12 +105,24 @@
       "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)",
       "entry_date": "2026-12-21",
       "entry_price": 1106.0,
+      "bars_held": 1,
+      "current_price": 1086.199951171875,
+      "unrealized_pct": -1.7902394962138302
+    },
+    {
+      "ticker": "ADANIENT.NS",
+      "signal_date": "2026-12-21",
+      "rule_number": 6,
+      "rule_score": 46.329,
+      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
+      "entry_date": "2026-12-22",
+      "entry_price": 2278.0,
       "bars_held": 0,
-      "current_price": 1083.0,
-      "unrealized_pct": -2.0795660036166397
+      "current_price": 2268.300048828125,
+      "unrealized_pct": -0.4258099724264719
     }
   ],
   "history": [],
-  "last_processed": "2026-12-21",
-  "updated_at": "2026-12-21T17:44:48.031462+05:30"
+  "last_processed": "2026-12-22",
+  "updated_at": "2026-12-22T17:41:11.816940+05:30"
 }
