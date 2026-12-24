@@ -9,9 +9,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 319.8999938964844,
-      "bars_held": 7,
-      "current_price": 319.3999938964844,
-      "unrealized_pct": -0.1562988463706505
+      "bars_held": 8,
+      "current_price": 316.20001220703125,
+      "unrealized_pct": -1.1566057393081364
     },
     {
       "ticker": "TMPV.NS",
@@ -21,9 +21,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-14",
       "entry_price": 267.25,
-      "bars_held": 7,
-      "current_price": 253.0,
-      "unrealized_pct": -5.332086061739949
+      "bars_held": 8,
+      "current_price": 249.75,
+      "unrealized_pct": -6.54817586529467
     },
     {
       "ticker": "TRENT.NS",
@@ -33,9 +33,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 3190.0,
-      "bars_held": 6,
-      "current_price": 3203.5,
-      "unrealized_pct": 0.42319749216301883
+      "bars_held": 7,
+      "current_price": 3211.0,
+      "unrealized_pct": 0.6583072100313503
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -45,9 +45,9 @@
       "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 878.0,
-      "bars_held": 6,
-      "current_price": 865.0,
-      "unrealized_pct": -1.4806378132118492
+      "bars_held": 7,
+      "current_price": 859.7999877929688,
+      "unrealized_pct": -2.0728943288190527
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -57,9 +57,9 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
-      "bars_held": 5,
-      "current_price": 2189.0,
-      "unrealized_pct": 0.9872624736864122
+      "bars_held": 6,
+      "current_price": 2125.0,
+      "unrealized_pct": -1.9653116689887562
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -69,9 +69,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-17",
       "entry_price": 162.0,
-      "bars_held": 4,
-      "current_price": 159.32000732421875,
-      "unrealized_pct": -1.6543164665316357
+      "bars_held": 5,
+      "current_price": 158.41000366210938,
+      "unrealized_pct": -2.2160471221547073
     },
     {
       "ticker": "COALINDIA.NS",
@@ -81,9 +81,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-18",
       "entry_price": 387.0,
-      "bars_held": 3,
-      "current_price": 382.3999938964844,
-      "unrealized_pct": -1.1886320680918883
+      "bars_held": 4,
+      "current_price": 383.0,
+      "unrealized_pct": -1.033591731266148
     },
     {
       "ticker": "SHRIRAMFIN.NS",
@@ -93,9 +93,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-21",
       "entry_price": 889.1500244140625,
-      "bars_held": 2,
-      "current_price": 874.2999877929688,
-      "unrealized_pct": -1.6701384708255218
+      "bars_held": 3,
+      "current_price": 872.2999877929688,
+      "unrealized_pct": -1.895072390308672
     },
     {
       "ticker": "SBIN.NS",
@@ -105,9 +105,9 @@
       "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)",
       "entry_date": "2026-12-21",
       "entry_price": 1106.0,
-      "bars_held": 2,
-      "current_price": 1091.800048828125,
-      "unrealized_pct": -1.2839015526107556
+      "bars_held": 3,
+      "current_price": 1092.0,
+      "unrealized_pct": -1.2658227848101222
     },
     {
       "ticker": "ADANIENT.NS",
@@ -117,12 +117,12 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-22",
       "entry_price": 2278.0,
-      "bars_held": 1,
-      "current_price": 2260.0,
-      "unrealized_pct": -0.7901668129938533
+      "bars_held": 2,
+      "current_price": 2286.800048828125,
+      "unrealized_pct": 0.386305918706098
     }
   ],
   "history": [],
-  "last_processed": "2026-12-23",
-  "updated_at": "2026-12-23T17:39:38.321671+05:30"
+  "last_processed": "2026-12-24",
+  "updated_at": "2026-12-24T17:39:42.724295+05:30"
 }
