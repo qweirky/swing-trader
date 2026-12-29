@@ -1,30 +1,21 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "ticker": "TATACONSUM.NS",
+      "signal_date": "2026-12-29",
+      "rule_number": 6,
+      "rule_score": 46.329,
+      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True"
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "signal_date": "2026-12-29",
+      "rule_number": 7,
+      "rule_score": 45.251,
+      "rule": "return_10d_pct < -4.44 (15th pct) AND dist_from_52w_low_pct > 17.36 (75th pct) AND return_3d_pct < -2.48 (15th pct)"
+    }
+  ],
   "active": [
-    {
-      "ticker": "NTPC.NS",
-      "signal_date": "2026-12-11",
-      "rule_number": 18,
-      "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
-      "entry_date": "2026-12-14",
-      "entry_price": 319.8999938964844,
-      "bars_held": 9,
-      "current_price": 319.0,
-      "unrealized_pct": -0.28133601552227105
-    },
-    {
-      "ticker": "TMPV.NS",
-      "signal_date": "2026-12-11",
-      "rule_number": 18,
-      "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
-      "entry_date": "2026-12-14",
-      "entry_price": 267.25,
-      "bars_held": 9,
-      "current_price": 249.60000610351562,
-      "unrealized_pct": -6.6043008031747
-    },
     {
       "ticker": "TRENT.NS",
       "signal_date": "2026-12-14",
@@ -33,9 +24,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 3190.0,
-      "bars_held": 8,
-      "current_price": 3211.0,
-      "unrealized_pct": 0.6583072100313503
+      "bars_held": 9,
+      "current_price": 3264.0,
+      "unrealized_pct": 2.319749216300937
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -45,9 +36,9 @@
       "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
       "entry_date": "2026-12-15",
       "entry_price": 878.0,
-      "bars_held": 8,
-      "current_price": 857.5499877929688,
-      "unrealized_pct": -2.329158565721101
+      "bars_held": 9,
+      "current_price": 850.75,
+      "unrealized_pct": -3.10364464692483
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -57,9 +48,9 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
-      "bars_held": 7,
-      "current_price": 2149.0,
-      "unrealized_pct": -0.8580963654855722
+      "bars_held": 8,
+      "current_price": 2149.800048828125,
+      "unrealized_pct": -0.8211869360668311
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -69,9 +60,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-17",
       "entry_price": 162.0,
-      "bars_held": 6,
-      "current_price": 158.55999755859375,
-      "unrealized_pct": -2.123458297164349
+      "bars_held": 7,
+      "current_price": 157.9499969482422,
+      "unrealized_pct": -2.5000018838011173
     },
     {
       "ticker": "COALINDIA.NS",
@@ -81,9 +72,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-18",
       "entry_price": 387.0,
-      "bars_held": 5,
-      "current_price": 384.75,
-      "unrealized_pct": -0.5813953488372103
+      "bars_held": 6,
+      "current_price": 382.20001220703125,
+      "unrealized_pct": -1.240306923247736
     },
     {
       "ticker": "SHRIRAMFIN.NS",
@@ -93,9 +84,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-21",
       "entry_price": 889.1500244140625,
-      "bars_held": 4,
-      "current_price": 862.0,
-      "unrealized_pct": -3.053480702759248
+      "bars_held": 5,
+      "current_price": 852.5999755859375,
+      "unrealized_pct": -4.11067287010547
     },
     {
       "ticker": "SBIN.NS",
@@ -105,9 +96,9 @@
       "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)",
       "entry_date": "2026-12-21",
       "entry_price": 1106.0,
-      "bars_held": 4,
-      "current_price": 1101.800048828125,
-      "unrealized_pct": -0.3797424206035238
+      "bars_held": 5,
+      "current_price": 1085.0999755859375,
+      "unrealized_pct": -1.8896947933148778
     },
     {
       "ticker": "ADANIENT.NS",
@@ -117,12 +108,45 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-22",
       "entry_price": 2278.0,
-      "bars_held": 3,
-      "current_price": 2263.5,
-      "unrealized_pct": -0.6365232660228259
+      "bars_held": 4,
+      "current_price": 2256.0,
+      "unrealized_pct": -0.9657594381035972
     }
   ],
-  "history": [],
-  "last_processed": "2026-12-28",
-  "updated_at": "2026-12-28T17:45:05.148326+05:30"
+  "history": [
+    {
+      "ticker": "NTPC.NS",
+      "signal_date": "2026-12-11",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-14",
+      "entry_price": 319.8999938964844,
+      "bars_held": 10,
+      "current_price": 317.0,
+      "unrealized_pct": -0.9065314010048953,
+      "exit_date": "2026-12-29",
+      "exit_price": 317.0,
+      "raw_return_pct": -0.9065314010048953,
+      "return_pct": -1.0065314010048954
+    },
+    {
+      "ticker": "TMPV.NS",
+      "signal_date": "2026-12-11",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-14",
+      "entry_price": 267.25,
+      "bars_held": 10,
+      "current_price": 247.3000030517578,
+      "unrealized_pct": -7.4649193445246675,
+      "exit_date": "2026-12-29",
+      "exit_price": 247.3000030517578,
+      "raw_return_pct": -7.4649193445246675,
+      "return_pct": -7.564919344524667
+    }
+  ],
+  "last_processed": "2026-12-29",
+  "updated_at": "2026-12-29T17:41:53.769361+05:30"
 }

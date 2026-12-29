@@ -1,1 +1,3 @@
-
+ticker,signal_date,rule_number,rule_score,rule,entry_date,entry_price,bars_held,current_price,unrealized_pct,exit_date,exit_price,raw_return_pct,return_pct
+NTPC.NS,2026-12-11,18,21.214,dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True,2026-12-14,319.8999938964844,10,317.0,-0.9065314010048953,2026-12-29,317.0,-0.9065314010048953,-1.0065314010048954
+TMPV.NS,2026-12-11,18,21.214,dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True,2026-12-14,267.25,10,247.3000030517578,-7.4649193445246675,2026-12-29,247.3000030517578,-7.4649193445246675,-7.564919344524667
