@@ -1,45 +1,21 @@
 {
   "pending": [
     {
-      "ticker": "TATACONSUM.NS",
-      "signal_date": "2026-12-29",
-      "rule_number": 6,
-      "rule_score": 46.329,
-      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True"
-    },
-    {
-      "ticker": "MARUTI.NS",
-      "signal_date": "2026-12-29",
-      "rule_number": 7,
-      "rule_score": 45.251,
-      "rule": "return_10d_pct < -4.44 (15th pct) AND dist_from_52w_low_pct > 17.36 (75th pct) AND return_3d_pct < -2.48 (15th pct)"
-    }
-  ],
-  "active": [
-    {
-      "ticker": "TRENT.NS",
-      "signal_date": "2026-12-14",
+      "ticker": "BSE.NS",
+      "signal_date": "2026-12-30",
       "rule_number": 5,
       "rule_score": 46.378,
-      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
-      "entry_date": "2026-12-15",
-      "entry_price": 3190.0,
-      "bars_held": 9,
-      "current_price": 3264.0,
-      "unrealized_pct": 2.319749216300937
+      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)"
     },
     {
       "ticker": "HDFCBANK.NS",
-      "signal_date": "2026-12-14",
-      "rule_number": 14,
-      "rule_score": 41.505,
-      "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
-      "entry_date": "2026-12-15",
-      "entry_price": 878.0,
-      "bars_held": 9,
-      "current_price": 850.75,
-      "unrealized_pct": -3.10364464692483
-    },
+      "signal_date": "2026-12-30",
+      "rule_number": 5,
+      "rule_score": 46.378,
+      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)"
+    }
+  ],
+  "active": [
     {
       "ticker": "HINDUNILVR.NS",
       "signal_date": "2026-12-15",
@@ -48,9 +24,9 @@
       "rule": "return_5d_pct < -3.18 (15th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND dist_sma20_pct > 1.50 (60th pct)",
       "entry_date": "2026-12-16",
       "entry_price": 2167.60009765625,
-      "bars_held": 8,
-      "current_price": 2149.800048828125,
-      "unrealized_pct": -0.8211869360668311
+      "bars_held": 9,
+      "current_price": 2103.60009765625,
+      "unrealized_pct": -2.9525741426751573
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -60,9 +36,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-17",
       "entry_price": 162.0,
-      "bars_held": 7,
-      "current_price": 157.9499969482422,
-      "unrealized_pct": -2.5000018838011173
+      "bars_held": 8,
+      "current_price": 155.07000732421875,
+      "unrealized_pct": -4.2777732566550934
     },
     {
       "ticker": "COALINDIA.NS",
@@ -72,9 +48,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-18",
       "entry_price": 387.0,
-      "bars_held": 6,
-      "current_price": 382.20001220703125,
-      "unrealized_pct": -1.240306923247736
+      "bars_held": 7,
+      "current_price": 385.0,
+      "unrealized_pct": -0.5167958656330796
     },
     {
       "ticker": "SHRIRAMFIN.NS",
@@ -84,9 +60,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-21",
       "entry_price": 889.1500244140625,
-      "bars_held": 5,
-      "current_price": 852.5999755859375,
-      "unrealized_pct": -4.11067287010547
+      "bars_held": 6,
+      "current_price": 818.0,
+      "unrealized_pct": -8.002026931388706
     },
     {
       "ticker": "SBIN.NS",
@@ -96,9 +72,9 @@
       "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)",
       "entry_date": "2026-12-21",
       "entry_price": 1106.0,
-      "bars_held": 5,
-      "current_price": 1085.0999755859375,
-      "unrealized_pct": -1.8896947933148778
+      "bars_held": 6,
+      "current_price": 1071.699951171875,
+      "unrealized_pct": -3.1012702376243206
     },
     {
       "ticker": "ADANIENT.NS",
@@ -108,9 +84,33 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-22",
       "entry_price": 2278.0,
-      "bars_held": 4,
-      "current_price": 2256.0,
-      "unrealized_pct": -0.9657594381035972
+      "bars_held": 5,
+      "current_price": 2256.5,
+      "unrealized_pct": -0.9438103599648806
+    },
+    {
+      "ticker": "TATACONSUM.NS",
+      "signal_date": "2026-12-29",
+      "rule_number": 6,
+      "rule_score": 46.329,
+      "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
+      "entry_date": "2026-12-30",
+      "entry_price": 1090.300048828125,
+      "bars_held": 0,
+      "current_price": 1057.199951171875,
+      "unrealized_pct": -3.0358705103082917
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "signal_date": "2026-12-29",
+      "rule_number": 7,
+      "rule_score": 45.251,
+      "rule": "return_10d_pct < -4.44 (15th pct) AND dist_from_52w_low_pct > 17.36 (75th pct) AND return_3d_pct < -2.48 (15th pct)",
+      "entry_date": "2026-12-30",
+      "entry_price": 12982.0,
+      "bars_held": 0,
+      "current_price": 12802.0,
+      "unrealized_pct": -1.3865352025882016
     }
   ],
   "history": [
@@ -145,8 +145,40 @@
       "exit_price": 247.3000030517578,
       "raw_return_pct": -7.4649193445246675,
       "return_pct": -7.564919344524667
+    },
+    {
+      "ticker": "TRENT.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 5,
+      "rule_score": 46.378,
+      "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
+      "entry_date": "2026-12-15",
+      "entry_price": 3190.0,
+      "bars_held": 10,
+      "current_price": 3309.5,
+      "unrealized_pct": 3.7460815047021923,
+      "exit_date": "2026-12-30",
+      "exit_price": 3309.5,
+      "raw_return_pct": 3.7460815047021923,
+      "return_pct": 3.646081504702192
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "signal_date": "2026-12-14",
+      "rule_number": 14,
+      "rule_score": 41.505,
+      "rule": "macd_hist_norm < -0.00 (25th pct) AND return_20d_pct > 8.79 (85th pct)",
+      "entry_date": "2026-12-15",
+      "entry_price": 878.0,
+      "bars_held": 10,
+      "current_price": 831.7999877929688,
+      "unrealized_pct": -5.261960388044562,
+      "exit_date": "2026-12-30",
+      "exit_price": 831.7999877929688,
+      "raw_return_pct": -5.261960388044562,
+      "return_pct": -5.361960388044562
     }
   ],
-  "last_processed": "2026-12-29",
-  "updated_at": "2026-12-29T17:41:53.769361+05:30"
+  "last_processed": "2026-12-30",
+  "updated_at": "2026-12-30T17:37:47.469956+05:30"
 }
