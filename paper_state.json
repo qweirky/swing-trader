@@ -1,26 +1,6 @@
 {
-  "pending": [
-    {
-      "ticker": "RELIANCE.NS",
-      "signal_date": "2026-12-31",
-      "rule_number": 18,
-      "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True"
-    }
-  ],
+  "pending": [],
   "active": [
-    {
-      "ticker": "TATASTEEL.NS",
-      "signal_date": "2026-12-16",
-      "rule_number": 18,
-      "rule_score": 21.214,
-      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
-      "entry_date": "2026-12-17",
-      "entry_price": 162.0,
-      "bars_held": 9,
-      "current_price": 156.8000030517578,
-      "unrealized_pct": -3.2098746594087624
-    },
     {
       "ticker": "COALINDIA.NS",
       "signal_date": "2026-12-17",
@@ -29,9 +9,9 @@
       "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
       "entry_date": "2026-12-18",
       "entry_price": 387.0,
-      "bars_held": 8,
-      "current_price": 387.0,
-      "unrealized_pct": 0.0
+      "bars_held": 9,
+      "current_price": 390.0,
+      "unrealized_pct": 0.7751937984496138
     },
     {
       "ticker": "SHRIRAMFIN.NS",
@@ -41,9 +21,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-21",
       "entry_price": 889.1500244140625,
-      "bars_held": 7,
-      "current_price": 841.7999877929688,
-      "unrealized_pct": -5.325314662426828
+      "bars_held": 8,
+      "current_price": 845.0,
+      "unrealized_pct": -4.965419018366079
     },
     {
       "ticker": "SBIN.NS",
@@ -53,9 +33,9 @@
       "rule": "return_5d_pct < -1.86 (25th pct) AND sma20_vs_sma50_pct > 4.75 (85th pct) AND return_1d_pct > 1.56 (85th pct)",
       "entry_date": "2026-12-21",
       "entry_price": 1106.0,
-      "bars_held": 7,
-      "current_price": 1083.0,
-      "unrealized_pct": -2.0795660036166397
+      "bars_held": 8,
+      "current_price": 1070.0,
+      "unrealized_pct": -3.2549728752260365
     },
     {
       "ticker": "ADANIENT.NS",
@@ -65,9 +45,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-22",
       "entry_price": 2278.0,
-      "bars_held": 6,
-      "current_price": 2248.5,
-      "unrealized_pct": -1.2949956101843685
+      "bars_held": 7,
+      "current_price": 2237.0,
+      "unrealized_pct": -1.7998244073748948
     },
     {
       "ticker": "TATACONSUM.NS",
@@ -77,9 +57,9 @@
       "rule": "atr_pct > 2.61 (60th pct) AND vol_ratio > 1.40 (85th pct) AND hammer == True",
       "entry_date": "2026-12-30",
       "entry_price": 1090.300048828125,
-      "bars_held": 1,
-      "current_price": 1083.0999755859375,
-      "unrealized_pct": -0.6603753939043
+      "bars_held": 2,
+      "current_price": 1088.0999755859375,
+      "unrealized_pct": -0.2017860353718426
     },
     {
       "ticker": "MARUTI.NS",
@@ -89,9 +69,9 @@
       "rule": "return_10d_pct < -4.44 (15th pct) AND dist_from_52w_low_pct > 17.36 (75th pct) AND return_3d_pct < -2.48 (15th pct)",
       "entry_date": "2026-12-30",
       "entry_price": 12982.0,
-      "bars_held": 1,
-      "current_price": 12878.0,
-      "unrealized_pct": -0.8011092281620669
+      "bars_held": 2,
+      "current_price": 13000.0,
+      "unrealized_pct": 0.1386535202588135
     },
     {
       "ticker": "BSE.NS",
@@ -101,9 +81,9 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-31",
       "entry_price": 4008.0,
-      "bars_held": 0,
-      "current_price": 4149.89990234375,
-      "unrealized_pct": 3.5404167251434693
+      "bars_held": 1,
+      "current_price": 4170.0,
+      "unrealized_pct": 4.041916167664672
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -113,9 +93,21 @@
       "rule": "dist_sma20_pct < -3.40 (15th pct) AND dist_from_52w_low_pct > 21.86 (85th pct) AND return_5d_pct < -0.46 (40th pct)",
       "entry_date": "2026-12-31",
       "entry_price": 836.5,
+      "bars_held": 1,
+      "current_price": 842.5,
+      "unrealized_pct": 0.7172743574417106
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "signal_date": "2026-12-31",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2027-01-01",
+      "entry_price": 1225.0,
       "bars_held": 0,
-      "current_price": 847.9000244140625,
-      "unrealized_pct": 1.362824197736101
+      "current_price": 1230.699951171875,
+      "unrealized_pct": 0.46530213647959506
     }
   ],
   "history": [
@@ -198,8 +190,24 @@
       "exit_price": 2122.0,
       "raw_return_pct": -2.1037135819266584,
       "return_pct": -2.2037135819266584
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "signal_date": "2026-12-16",
+      "rule_number": 18,
+      "rule_score": 21.214,
+      "rule": "dist_sma200_pct < -3.96 (15th pct) AND bullish_engulfing == True",
+      "entry_date": "2026-12-17",
+      "entry_price": 162.0,
+      "bars_held": 10,
+      "current_price": 155.1999969482422,
+      "unrealized_pct": -4.197532747998645,
+      "exit_date": "2027-01-01",
+      "exit_price": 155.1999969482422,
+      "raw_return_pct": -4.197532747998645,
+      "return_pct": -4.297532747998645
     }
   ],
-  "last_processed": "2026-12-31",
-  "updated_at": "2026-12-31T17:37:47.471065+05:30"
+  "last_processed": "2027-01-01",
+  "updated_at": "2027-01-01T17:37:14.049703+05:30"
 }
